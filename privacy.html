@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for NoiseGuard – Notification Manager.">
+  <title>Privacy Policy - NoiseGuard</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 30px 16px;
+      background: #f4f8fa;
+      color: #263238;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 35px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 3px 18px rgba(0,0,0,.06);
+    }
+    h1, h2, h3 { color: #102f45; line-height: 1.4; }
+    h1 { font-size: 30px; margin-bottom: 8px; }
+    h2 {
+      font-size: 21px;
+      margin-top: 30px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e8eef1;
+    }
+    h3 { font-size: 17px; margin-top: 22px; }
+    p { margin: 12px 0; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 8px; }
+    a { color: #087fa5; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      display: inline-block;
+      max-width: 100%;
+      padding: 3px 6px;
+      border-radius: 4px;
+      background: #eef4f6;
+      overflow-wrap: anywhere;
+    }
+    .subtitle { color: #71818a; margin-bottom: 25px; }
+    .highlight {
+      margin: 20px 0;
+      padding: 15px 18px;
+      border-left: 4px solid #0b87a5;
+      border-radius: 5px;
+      background: #eef9fb;
+    }
+    .action-needed {
+      margin: 20px 0;
+      padding: 15px 18px;
+      border-left: 4px solid #d28b16;
+      border-radius: 5px;
+      background: #fff8e9;
+    }
+    .permission {
+      margin: 12px 0;
+      padding: 12px 15px;
+      border: 1px solid #e8eef1;
+      border-radius: 8px;
+    }
+    footer {
+      margin-top: 35px;
+      padding-top: 20px;
+      border-top: 1px solid #e8eef1;
+      text-align: center;
+      color: #87949a;
+      font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      body { padding: 12px; }
+      .container { padding: 22px 18px; }
+      h1 { font-size: 25px; }
+      h2 { font-size: 19px; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>Privacy Policy</h1>
+  <p><strong>NoiseGuard – Notification Manager</strong></p>
+  <p class="subtitle">Effective Date: December 6, 2026</p>
+
+  <p>
+    This Privacy Policy explains how <strong>NoiseGuard – Notification Manager</strong>
+    ("NoiseGuard", "App", "we", "our", or "us") accesses and handles information
+    when you use the Android application.
+  </p>
+
+  <div class="action-needed">
+    <strong>Publisher review required before publication</strong>
+    <p>
+      This draft is based on the Android permissions and package-visibility declarations
+      supplied for the app. Those declarations do not establish whether the app stores,
+      uploads, shares, or deletes notification or usage information, or whether the final
+      APK includes advertising, analytics, crash-reporting, or other SDKs. Complete the
+      clearly marked items in this policy to match the released app and its merged manifest.
+      Do not publish statements about local-only processing or no data collection unless
+      you have verified them in the actual build.
+    </p>
+  </div>
+
+  <div class="highlight">
+    <strong>What NoiseGuard is designed to do</strong>
+    <p>
+      NoiseGuard provides tools for managing notification interruptions. Depending on
+      the features you enable and the Android access you grant, the app may process
+      notification-related information and app-usage information to provide its features.
+    </p>
+  </div>
+
+  <h2>1. Information the App May Access</h2>
+
+  <h3>A. Notification information</h3>
+  <p>
+    If the installed version provides notification-listener functionality and you enable
+    Notification Access in Android settings, NoiseGuard may receive information contained
+    in notifications posted by other apps. Depending on the source notification, this may
+    include the app name, notification title, text, time, and other notification metadata.
+  </p>
+  <p>
+    This information is used only for the notification-management features you choose to
+    use, such as applying your notification rules or presenting notification controls.
+    <strong>Describe the actual processing here:</strong>
+    [STATE WHETHER NOTIFICATION CONTENT IS PROCESSED ONLY ON THE DEVICE, STORED LOCALLY,
+    TRANSMITTED TO A SERVER, OR SHARED WITH ANY SERVICE. IDENTIFY ANY EXCEPTIONS.]
+  </p>
+  <p>
+    Note: the permission list supplied for this draft does not include the notification
+    listener service declaration. If NoiseGuard uses Android's NotificationListenerService,
+    verify that the service is declared in the manifest with the required
+    <code>android.permission.BIND_NOTIFICATION_LISTENER_SERVICE</code> service permission.
+    This is normally declared on the service, not as a user-granted runtime permission.
+  </p>
+
+  <h3>B. App-usage information</h3>
+  <p>
+    If you grant Usage Access, NoiseGuard may access Android usage statistics through
+    <code>android.permission.PACKAGE_USAGE_STATS</code>. Depending on the implementation,
+    this may include information such as which apps were used and usage-event timing.
+    The app uses this information for:
+    [DESCRIBE THE SPECIFIC FEATURE THAT NEEDS USAGE ACCESS AND WHETHER THE INFORMATION
+    IS STORED OR SHARED.]
+  </p>
+
+  <h3>C. App settings and rules</h3>
+  <p>
+    NoiseGuard may store settings you create, such as notification rules, selected apps,
+    sound or vibration preferences, and other configuration choices. Specify where these
+    settings are stored and whether they are included in Android backup:
+    [DESCRIBE LOCAL STORAGE, CLOUD STORAGE, BACKUP, AND DELETION BEHAVIOR.]
+  </p>
+
+  <h3>D. Text-to-Speech (TTS)</h3>
+  <p>
+    The app declares visibility for Android Text-to-Speech services so it can identify
+    compatible TTS engines. If you use a spoken-notification feature, text may be passed
+    to the selected TTS engine to generate speech. TTS engines are provided by Android
+    or third parties and may process information under their own privacy terms.
+    NoiseGuard's own handling of text sent to a TTS engine is:
+    [DESCRIBE WHETHER TEXT IS SENT TO AN ON-DEVICE ENGINE OR A NETWORK-BASED ENGINE.]
+  </p>
+
+  <h2>2. Android Permissions and Device Features</h2>
+  <p>
+    NoiseGuard requests or declares the following permissions and features for the
+    corresponding functions. Actual behavior depends on the app version, Android version,
+    device manufacturer, and the access you grant.
+  </p>
+
+  <div class="permission">
+    <strong><code>android.permission.POST_NOTIFICATIONS</code></strong>
+    <p>Allows NoiseGuard to post its own notifications on Android versions that require this permission.</p>
+  </div>
+  <div class="permission">
+    <strong><code>android.permission.VIBRATE</code></strong>
+    <p>Allows the app to use device vibration for supported alerts or feedback.</p>
+  </div>
+  <div class="permission">
+    <strong><code>android.permission.WAKE_LOCK</code></strong>
+    <p>Allows the app to keep the device awake temporarily while performing supported background work.</p>
+  </div>
+  <div class="permission">
+    <strong><code>android.permission.ACCESS_NOTIFICATION_POLICY</code></strong>
+    <p>
+      Allows supported features to access or change Do Not Disturb / notification policy
+      settings after you grant Notification Policy Access in Android settings.
+    </p>
+  </div>
+  <div class="permission">
+    <strong><code>android.permission.PACKAGE_USAGE_STATS</code></strong>
+    <p>
+      Allows access to app-usage statistics only after the user grants the special Usage
+      Access setting. Explain the exact feature that uses these statistics in Section 1B.
+    </p>
+  </div>
+  <div class="permission">
+    <strong><code>android.hardware.camera.flash</code> (optional feature)</strong>
+    <p>
+      Declares that flash hardware may be used when available, without making a flash
+      feature a requirement for installing the app. The supplied snippet does not show
+      the CAMERA permission; verify the final manifest and the actual flash implementation
+      before describing how flash access works.
+    </p>
+  </div>
+  <div class="permission">
+    <strong>Package visibility: launcher apps and TTS services</strong>
+    <p>
+      The supplied <code>&lt;queries&gt;</code> declarations allow the app to discover
+      apps matching the launcher intent and compatible Text-to-Speech services, including
+      the listed Google TTS package. This declaration does not by itself grant access to
+      the contents of those apps.
+    </p>
+  </div>
+
+  <h2>3. How We Use Information</h2>
+  <p>Depending on the features you enable, information accessed by NoiseGuard may be used to:</p>
+  <ul>
+    <li>Apply notification rules and preferences that you configure.</li>
+    <li>Manage supported notification interruptions and alert behavior.</li>
+    <li>Provide optional sound, vibration, flash, or spoken-alert features, if present in the released version.</li>
+    <li>Identify compatible apps or TTS engines for app functionality.</li>
+    <li>Save and apply your app settings.</li>
+    <li>Maintain, troubleshoot, and improve the app, as described in the data-handling details below.</li>
+  </ul>
+  <p>
+    <strong>Advertising, analytics, diagnostics, and tracking:</strong>
+    [STATE WHETHER THE APP USES ADS, ANALYTICS, CRASH REPORTING, ATTRIBUTION, OR OTHER
+    TRACKING TECHNOLOGIES. NAME EACH THIRD-PARTY PROVIDER AND LINK TO ITS PRIVACY POLICY.]
+  </p>
+
+  <h2>4. Data Storage and Retention</h2>
+  <p>
+    Explain what information is stored, where it is stored, how long it is retained, and
+    how users can delete it:
+    [INSERT THE APP'S ACTUAL LOCAL STORAGE, SERVER STORAGE, BACKUP, RETENTION, AND DELETION
+    PRACTICES. If no information is retained, state that only after verifying the code.]
+  </p>
+
+  <h2>5. Data Sharing and Third-Party Services</h2>
+  <p>
+    [IDENTIFY ANY INFORMATION SHARED WITH SERVICE PROVIDERS, ANALYTICS OR CRASH REPORTING
+    TOOLS, AD NETWORKS, CLOUD SERVICES, OR OTHER THIRD PARTIES. Explain the purpose of each
+    disclosure. If the app does not share information, confirm this against all SDKs and
+    network requests in the released build before making that statement.]
+  </p>
+  <p>
+    Android, the device manufacturer, and any TTS engine or other third-party app you choose
+    may process information under their own privacy policies. NoiseGuard does not control
+    the independent practices of those providers.
+  </p>
+
+  <h2>6. Internet and Network Access</h2>
+  <p>
+    The permission snippet supplied for this draft does not show
+    <code>android.permission.INTERNET</code>. However, libraries or SDKs can add permissions
+    to the merged manifest. Verify the final merged manifest and inspect network behavior
+    before stating whether NoiseGuard connects to the internet or sends information to
+    external services.
+  </p>
+  <p>Actual network behavior of the released app: [DESCRIBE ALL NETWORK CONNECTIONS AND THEIR PURPOSES, OR CONFIRM NONE AFTER VERIFICATION.]</p>
+
+  <h2>7. Data Security</h2>
+  <p>
+    We use reasonable technical and organizational measures appropriate to the information
+    processed by the app. No method of electronic storage or transmission is completely
+    secure. Add details of any encryption, access controls, or other safeguards actually
+    implemented: [INSERT VERIFIED SECURITY PRACTICES.]
+  </p>
+
+  <h2>8. Your Choices and Controls</h2>
+  <p>You can manage the relevant Android access through your device settings, including:</p>
+  <ul>
+    <li>Allowing or revoking Notification Access, if the app provides a notification listener.</li>
+    <li>Granting or revoking Notification Policy Access.</li>
+    <li>Granting or revoking Usage Access.</li>
+    <li>Allowing or denying the app's notification permission.</li>
+    <li>Changing app notification, sound, vibration, and other preferences.</li>
+    <li>Clearing app storage or uninstalling NoiseGuard.</li>
+  </ul>
+  <p>
+    Revoking an access permission may prevent the related feature from working. Explain
+    any additional in-app data deletion or account-deletion process here:
+    [INSERT PROCESS, OR STATE THAT THE APP DOES NOT PROVIDE ACCOUNTS IF VERIFIED.]
+  </p>
+
+  <h2>9. Children's Privacy</h2>
+  <p>
+    NoiseGuard is not designed to knowingly collect personal information from children.
+    [REVIEW THIS SECTION AGAINST YOUR TARGET AUDIENCE, APPLICABLE AGE REQUIREMENTS, AND
+    GOOGLE PLAY FAMILIES POLICY IF THE APP IS DIRECTED TO CHILDREN.]
+  </p>
+
+  <h2>10. International Users</h2>
+  <p>
+    If information is processed by external service providers, it may be processed in
+    countries where those providers or their systems operate. Describe applicable
+    international transfer safeguards here, if relevant:
+    [INSERT DETAILS OR REMOVE THIS SECTION IF NOT APPLICABLE.]
+  </p>
+
+  <h2>11. Changes to This Privacy Policy</h2>
+  <p>
+    We may update this Privacy Policy when the app's features, data practices, or legal
+    requirements change. We will publish the updated policy at this URL and revise the
+    effective date above. Please review this page periodically.
+  </p>
+
+  <h2>12. Contact Us</h2>
+  <p>
+    If you have questions or privacy requests concerning NoiseGuard, contact the app
+    publisher using the details below:
+  </p>
+  <p><strong>Developer / Publisher:</strong> 99Apps</p>
+  <p><strong>Email:</strong> <a href="mailto:hello99apps@outlook.com">hello99apps@outlook.com</a></p>
+  <p><strong>Website:</strong> [YOUR WEBSITE, IF AVAILABLE]</p>
+
+  <footer>
+    <p>&copy; 2026 99Apps. All rights reserved.</p>
+    <p>NoiseGuard – Notification Manager is published by 99Apps.</p>
+    <p>Privacy and transparency matter to us.</p>
+  </footer>
+</div>
+</body>
+</html>
